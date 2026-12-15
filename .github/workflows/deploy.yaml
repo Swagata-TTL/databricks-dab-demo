@@ -15,6 +15,10 @@ jobs:
   validate:
     name: Validate DAB
     runs-on: ubuntu-latest
+    environment: Tata-day19
+    env:
+        DATBRICKS_HOST: ${{ secrets.DATBRICKS_HOST }}
+        DATABRICKS_TOKEN: ${{ secrets.SWAG_DATBRICKS_TOKEN }}
 
     steps:
       - name: Checkout repository
