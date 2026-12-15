@@ -28,3 +28,7 @@ jobs:
         run: |
             echo "Checking Databricks CLI version"
             databricks --version
+            
+      - name: checking databricks auth names
+        run: databricks auth profiles
+            
