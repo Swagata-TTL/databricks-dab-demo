@@ -34,5 +34,5 @@ jobs:
             databricks --version
             
       - name: checking databricks auth names
-        run: databricks auth profiles
+        run: databricks workspace list /
             
