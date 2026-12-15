@@ -8,15 +8,15 @@ include:
 variables:
   catalog:
     description: Existing Unity Catalog catalog
-    default: databricks_ukwest
+    default: delvex_workspace
 
   schema:
     description: New schema created by DAB
-    default: student_performance
+    default: swag_etl_modern
 
   volume:
     description: New volume created by DAB
-    default: student_data_volume
+    default: swag_student_data_volume
 
 targets:
   test:
@@ -24,12 +24,12 @@ targets:
     default: true
 
     workspace:
-      host: https://adb-7405619484706556.16.azuredatabricks.net
-      root_path: /Workspace/Users/ashutoshh@delvex.io/.bundle/${bundle.name}/${bundle.target}
+      host: https://adb-7405619110216371.11.azuredatabricks.net/
+      root_path: /Workspace/Users/student03@delvex.io/.bundle/${bundle.name}/${bundle.target}
 
 
     variables:
-      catalog: databricks_ukwest
-      schema: student_performance
-      volume: student_data_volume
+      catalog: delvex_workspace
+      schema: swag_etl_modern
+      volume: swag_student_data_volume
 
